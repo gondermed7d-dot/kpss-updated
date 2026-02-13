@@ -1,0 +1,1567 @@
+{
+  "name": "Kültür ve Uygarlık (Yeni)",
+  "topics": {
+    "Kültür ve Uygarlık (Yeni)": [
+      {
+        "q": "Cülus ne demektir?",
+        "a": "Tahta oturma. Padişahın göreve başlaması ve bahşiş dağıtması."
+      },
+      {
+        "q": "Berat ne demektir?",
+        "a": "Atama/Terfi Belgesi. Padişahın yürütme ve yasama yetkisi."
+      },
+      {
+        "q": "Amanname ne demektir?",
+        "a": "Güvence Belgesi. Fethedilen bölge halkının haklarının korunması."
+      },
+      {
+        "q": "Lala ne demektir?",
+        "a": "Şehzade Eğitmeni. Şehzadenin sancak eğitimindeki hocası."
+      },
+      {
+        "q": "Tevkinname ne demektir?",
+        "a": "Yasakname. Padişahın koyduğu özel yasaklar (Örn: Tütün)."
+      },
+      {
+        "q": "Ekber ve Erşet ne demektir?",
+        "a": "En yaşlı ve en olgun. Veraset sistemindeki son büyük düzenleme."
+      },
+      {
+        "q": "Zillullahi fil-arz ne demektir?",
+        "a": "Allah'ın yeryüzündeki gölgesi. Padişahın unvanı ve teokratik gücü."
+      },
+      {
+        "q": "Bitinya ne demektir?",
+        "a": "Kuruluş bölgesi. Osmanlı'nın kurulduğu Bilecik-Bursa çevresi."
+      },
+      {
+        "q": "Osmanlı'nın yönetim biçimi nasıldı?",
+        "a": "Osmanlı Monarşi (Tek Adam), Teokrasi (Din) ve Çok Uluslu (Kozmopolit) bir yapıdadır."
+      },
+      {
+        "q": "İmparatorluk Kavramı nedir / hakkında ne biliyorsunuz?",
+        "a": "Mehmet Celal Hoca'nın deyimiyle biz \"sömürgeci\" bir imparatorluk değil, hizmet götüren bir medeniyetiz. Rusların sabunu bizden öğrendiğini, İngilizlerin Afrika'da Osmanlı bayrağıyla karşılaştığını unutma!"
+      },
+      {
+        "q": "Osmanlı'da siyasi ve dini güç nasıl birleşmiştir?",
+        "a": "Diğer Türk-İslam devletlerinde halife ve hükümdar ayrıydı; Osmanlı'da Yavuz Sultan Selim ile bu iki güç tek elde birleşti."
+      },
+      {
+        "q": "Veraset - 1. Murat döneminde veraset nasıl değişmiştir?",
+        "a": "Ülke \"Hanedanın malı\" olmaktan çıkıp \"Padişah ve oğullarının\" malı oldu (Merkezi otorite arttı)."
+      },
+      {
+        "q": "Veraset - Fatih döneminde veraset nasıl değişmiştir?",
+        "a": "\"Ülke Padişahındır\" dedi ve Nizam-ı Alem (dünya düzeni) için Kardeş Katlini getirdi."
+      },
+      {
+        "q": "Veraset - 1. Ahmet döneminde veraset nasıl değişmiştir?",
+        "a": "Ekber ve Erşet (En yaşlı ve olgun) sistemini getirdi; Sancak sistemini kaldırdı, Kafes sistemini başlattı."
+      },
+      {
+        "q": "Osmanlı hukuku hangi kaynaklardan oluşur?",
+        "a": "Osmanlı hukuku Şer'i, Örfi ve Fethedilen Bölge Yerel Kanunlarından oluşur. (ÖSYM bunu 5 kez sordu!)."
+      },
+      {
+        "q": "Padişah Unvanları: Han ne demektir?",
+        "a": "Hakan. Hünkar (Hünkoş), Hüdavendigar (1. Murat), Kayzer-i Rum (Fatih - Rum Kayzeri)."
+      },
+      {
+        "q": "Zillullahi fil Arz nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın \"Allah'ın yeryüzündeki gölgesi\" olduğu unvanıdır, teokrasiyi kanıtlar."
+      },
+      {
+        "q": "Cülus ve Kılıç Alayı nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın tahta çıkış törenidir. Eyüp Sultan' da yapılır, halka Akide Şekeri dağıtılır."
+      },
+      {
+        "q": "Berat nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın memur atama, tayin ve terfi yazısıdır (Yürütme yetkisidir)."
+      },
+      {
+        "q": "Tevkinname nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın koyduğu yasaklardır. 4. Murat'ın içki ve tütün yasağı en meşhur örnektir."
+      },
+      {
+        "q": "Amanname nedir / hakkında ne biliyorsunuz?",
+        "a": "Teslim olan düşmana (Eman dileyene) verilen can-mal güvenliği belgesidir. ?? Atın önüne çamurlu su koyma deneyiyle kalenin durumunun anlaşıldığı anekdotu hatırla!"
+      },
+      {
+        "q": "Ahitname nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın verdiği sözler veya ticari imtiyazlardır (Sözleşme)."
+      },
+      {
+        "q": "Adaletname nedir / hakkında ne biliyorsunuz?",
+        "a": "Yönetenlerin halka zulmetmesini engelleyen belgedir."
+      },
+      {
+        "q": "Kulluk Hakkı nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın devşirmeleri yargılama/öldürme yetkisidir."
+      },
+      {
+        "q": "Sancak Eğitimi nedir / hakkında ne biliyorsunuz?",
+        "a": "Şehzadeler (Çelebi/Efendi) yanlarında bir Lala ile sancağa gider. İlk giden 1. Murat, son giden 3. Mehmet'tir."
+      },
+      {
+        "q": "Önemli Sancaklar: Manisa ne demektir?",
+        "a": "Amasya. Trabzon, Kütahya... Anadolu dışındaki tek sancak Kefe (Kırım)."
+      },
+      {
+        "q": "Rumeli Yasağı nedir / hakkında ne biliyorsunuz?",
+        "a": "Rumeli' ye şehzade gönderilmez; çünkü isyan çıkarsa Bizans ve Haçlılar müdahale edebilir (Savcı Bey olayı)."
+      },
+      {
+        "q": "Başkentler nedir / hakkında ne biliyorsunuz?",
+        "a": "Bursa, Edirne ve İstanbul en önemlileridir. Konya asla başkent olmamıştır."
+      },
+      {
+        "q": "İznik nedir / hakkında ne biliyorsunuz?",
+        "a": "Hem Anadolu Selçuklu'ya hem Osmanlı'ya kısa süre başkentlik yapan ortak şehirdir."
+      },
+      {
+        "q": "İstanbul'un İsimleri: Dersaadet ne demektir?",
+        "a": "Payitaht. Asitane."
+      },
+      {
+        "q": "Saraylar - Klasik Dönem nedir / hakkında ne biliyorsunuz?",
+        "a": "Topkapı Sarayı (Fatih yaptırdı, 400 yıl merkez oldu, Batı etkisi yoktur)."
+      },
+      {
+        "q": "Saraylar - Geç Dönem: Dolmabahçe ne demektir?",
+        "a": "Çırağan. Beylerbeyi, Yıldız (Batı mimarisi, Barok, Rokoko etkisi vardır)."
+      },
+      {
+        "q": "Yıldız Sarayı Farkı: 2. Abdülhamid ne demektir?",
+        "a": "donanma baskısından korktuğu için kıyıya değil. kara içlerine yaptırmıştır."
+      },
+      {
+        "q": "Bitinya nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı'nın kurulduğu bölgenin coğrafi/antik adıdır."
+      },
+      {
+        "q": "Kasr-ı Adıl ne demektir?",
+        "a": "Adalet Köşkü. Padişahın divanı izlediği pencere."
+      },
+      {
+        "q": "Buyruldu ne demektir?",
+        "a": "Sadrazam emri. Sadrazamın yürütme yetkisini gösteren belge."
+      },
+      {
+        "q": "Tahrir ne demektir?",
+        "a": "Sayım/Kayıt. Fethedilen bölgenin envanter defteri."
+      },
+      {
+        "q": "Ruznamçe ne demektir?",
+        "a": "Günlük kayıtlar. Kazasker ve Defterdarın tuttuğu günlükler."
+      },
+      {
+        "q": "Erkan-ı Erbaa ne demektir?",
+        "a": "Dört Unsur. \"Ümera, Ulema, Esnaf, Köylü (Osmanlı toplum direkleri).\""
+      },
+      {
+        "q": "Mühimme ne demektir?",
+        "a": "Önemli işler defteri. Divan kararlarının yazıldığı defter."
+      },
+      {
+        "q": "Birun nedir / hakkında ne biliyorsunuz?",
+        "a": "Sarayın \"Dış\"ıdır. Devletin yönetim merkezidir. Divan-ı Hümayun burada toplanır."
+      },
+      {
+        "q": "Enderun nedir?",
+        "a": "Sarayın \"İç\"idir. Devşirmelerin okuduğu, bürokrat yetişen yerdir. Liyakat esaslıdır."
+      },
+      {
+        "q": "Harem nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın \"Evi\"dir. Kadınların eğitim aldığı bir okuldur. Valide Sultan haremin patronudur."
+      },
+      {
+        "q": "Şu konuyu açıklayın: Padişahların yabancı hatunlarla evlenmesi aşk değil, \"hatun tarafı taht kavgasın...",
+        "a": "Padişahların yabancı hatunlarla evlenmesi aşk değil, \"hatun tarafı taht kavgasına karışmasın\" diye yapılan merkezi otorite hamlesidir!"
+      },
+      {
+        "q": "Divan-ı Hümayun ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 2. Divan-ı Hümayun (Bakanlar Kurulu)"
+      },
+      {
+        "q": "Kurucu nedir / hakkında ne biliyorsunuz?",
+        "a": "Orhan Gazi | Kaldıran: 2. Mahmut (Nazırlıklar geldi)."
+      },
+      {
+        "q": "Başkanlık nedir / hakkında ne biliyorsunuz?",
+        "a": "Fatih' e kadar Padişah, Fatih' ten sonra Sadrazam. Padişah artık Kasr-ı Adıl penceresinden \"sizi izliyorum\" mesajı verir."
+      },
+      {
+        "q": "Kararlar nedir / hakkında ne biliyorsunuz?",
+        "a": "Hüküm denir, Mühimme Defterine yazılır. Kayıtları Nişancı tutar."
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Seyfiye (Kılıç Ehli - Yönetim & Ordu)",
+        "a": "Doğru. 3. Seyfiye (Kılıç Ehli - Yönetim & Ordu)"
+      },
+      {
+        "q": "Sadrazam kimdir?",
+        "a": "Padişahın mutlak vekili. Mührün sahibi. Savaşta Serdar-ı Ekrem."
+      },
+      {
+        "q": "Vezirler nedir / hakkında ne biliyorsunuz?",
+        "a": "Sadrazamın yardımcıları."
+      },
+      {
+        "q": "Yeniçeriler hakkında ne biliyorsunuz?",
+        "a": "İstanbul'un asayişi."
+      },
+      {
+        "q": "Kaptan-ı Derya kimdir?",
+        "a": "Denizlerin hakimi. (16. yy'dan sonra divan üyesi oldu)."
+      },
+      {
+        "q": "4. İlmiye (Kitap Ehli - Din ne demektir?",
+        "a": "Hukuk. Eğitim)"
+      },
+      {
+        "q": "Şeyhülislam kimdir?",
+        "a": "En üst din görevlisi. Fetva verir. Oy hakkı yoktur (Siyasi işlere karışmaz)."
+      },
+      {
+        "q": "Kazasker nedir / hakkında ne biliyorsunuz?",
+        "a": "En Çok Sorulan! Adalet ve Eğitim Bakanıdır. Kadı ve Müderris atamasını yapar. ?? Dikkat: Asker değildir, hukukçudur! Türk ve Medreseli olmak zorundadır."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Kalemiye (Kalem Ehli - Bürokrasi & Maliye)",
+        "a": "Doğru. 5. Kalemiye (Kalem Ehli - Bürokrasi & Maliye)"
+      },
+      {
+        "q": "Nişancı kimdir?",
+        "a": "Tuğra çeker. Örfi hukuk bilir. Tahrir Defterlerini tutar (Tapu-kadastro)."
+      },
+      {
+        "q": "Reisülküttap nedir / hakkında ne biliyorsunuz?",
+        "a": "Dışişleri bakanı (Önceden Nişancıya bağlıydı)."
+      },
+      {
+        "q": "Defterdar kimdir?",
+        "a": "Maliye bakanı. \"Hazinede para var mı?\" ondan sorulur."
+      },
+      {
+        "q": "Doğru/Yanlış: 6. Toplum Yapısı (Millet Sistemi)",
+        "a": "Doğru. 6. Toplum Yapısı (Millet Sistemi)"
+      },
+      {
+        "q": "Millet sistemi nedir?",
+        "a": "Irk değil, Din esasına dayanır (Müslüman-Gayrimüslim)."
+      },
+      {
+        "q": "Dikey Hareketlilik nedir / hakkında ne biliyorsunuz?",
+        "a": "Reaya (halk) iken eğitimle Askeri (yöneten) sınıfa geçebilirsin. Bu, sınıf ayrımı olmadığını kanıtlar."
+      },
+      {
+        "q": "Zımmi nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı'daki gayrimüslim halkın hukuksal statüsüdür."
+      },
+      {
+        "q": "Erkan-ı Erbaa: Toplumun 4 direği; Ümera (Asker) ne demektir?",
+        "a": "Ulema (Alim). Esnaf ve Köylü."
+      },
+      {
+        "q": "Bab-ı Ali ne demektir?",
+        "a": "Yüce Kapı. Sadrazamın makamı ve Osmanlı hükümeti."
+      },
+      {
+        "q": "Tahrir ne demektir?",
+        "a": "Yazma / Sayım. Vergi ve nüfus tespiti için yapılan kayıt işlemi."
+      },
+      {
+        "q": "Fetva ne demektir?",
+        "a": "Dini Karar. Şeyhülislamın bir işin İslam'a uygunluğunu onaylaması."
+      },
+      {
+        "q": "Reaya ne demektir?",
+        "a": "Halk. \"Vergi veren, yönetilen Müslüman ve Gayrimüslim kitle.\""
+      },
+      {
+        "q": "Müderris ne demektir?",
+        "a": "Profesör. Medresede eğitim veren yüksek hoca (Kazasker atar)."
+      },
+      {
+        "q": "Naib ne demektir?",
+        "a": "Vekil. Kadı vekili veya temsilcisi."
+      },
+      {
+        "q": "Muhtesip ne demektir?",
+        "a": "Zabıta. \"Çarşı-pazar denetçisi, tartı ve kalite kontrolcü.\""
+      },
+      {
+        "q": "Rikaptar ne demektir?",
+        "a": "Üzengi Tutan. \"Padişahın en yakınındaki, ona halkın nabzını tutan kişi.\""
+      },
+      {
+        "q": "Salyane ne demektir?",
+        "a": "Yıllık Vergi. Uzak eyaletlerden nakit alınan vergi."
+      },
+      {
+        "q": "Mültezim ne demektir?",
+        "a": "İltizam sahibi. İltizam ihalesini kazanan vergi mültezimi."
+      },
+      {
+        "q": "Voyvoda ne demektir?",
+        "a": "Yönetici unvanı. \"Eflak, Boğdan ve Erdel yöneticileri.\""
+      },
+      {
+        "q": "Hukuk-ı Şahane ne demektir?",
+        "a": "Padişahın hakları. Yargı bağımsızlığına rağmen padişahın da hukuka uyması."
+      },
+      {
+        "q": "Karye ne demektir?",
+        "a": "Köy. En küçük idari birim."
+      },
+      {
+        "q": "Hidiv ne demektir?",
+        "a": "Mısır Valisi unvanı. Kavalalı Mehmet Ali Paşa sonrası Mısır valilerine verilen isim."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Taşra İdari Hiyerarşisi (Büyükten Küçüğe)",
+        "a": "Doğru. 1. Taşra İdari Hiyerarşisi (Büyükten Küçüğe)"
+      },
+      {
+        "q": "Eyalet nedir / hakkında ne biliyorsunuz?",
+        "a": "Beylerbeyi yönetir. (Merkezden atanır)."
+      },
+      {
+        "q": "Sancak nedir / hakkında ne biliyorsunuz?",
+        "a": "Sancak Beyi yönetir. (Merkezden atanır)."
+      },
+      {
+        "q": "Kaza nedir / hakkında ne biliyorsunuz?",
+        "a": "Kadı yönetir. ?? Dikkat: Kadı hem belediye başkanı, hem hakim, hem kaymakam gibidir. Çok yönlüdür."
+      },
+      {
+        "q": "Köy nedir / hakkında ne biliyorsunuz?",
+        "a": "Köy Kethüdası ve Yiğitbaşı bulunur."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Güçler Dengesi (Soru Buradan Gelir!)",
+        "a": "Doğru. 2. Güçler Dengesi (Soru Buradan Gelir!)"
+      },
+      {
+        "q": "Yürütme nedir / hakkında ne biliyorsunuz?",
+        "a": "Beylerbeyi ve Sancak Beyi'ndedir."
+      },
+      {
+        "q": "Yargı nedir / hakkında ne biliyorsunuz?",
+        "a": "Kadı'dadır."
+      },
+      {
+        "q": "Doğru/Yanlış: Taşra'da Güçler Ayrılığı vardır. Kadı, Beylerbeyi'nden emir almaz; bu adaletin bağımsızlığını kanıtlar!",
+        "a": "Doğru. Taşra'da Güçler Ayrılığı vardır. Kadı, Beylerbeyi'nden emir almaz; bu adaletin bağımsızlığını kanıtlar!"
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Vilayet Nizamnamesi (Abdülaziz Dönemi)",
+        "a": "Doğru. 3. Vilayet Nizamnamesi (Abdülaziz Dönemi)"
+      },
+      {
+        "q": "Topraklar yeniden bölündü nedir / hakkında ne biliyorsunuz?",
+        "a": "Vilayet → Liva (İl) → Kaza → Nahiye (Yeni gelen birim) → Köy."
+      },
+      {
+        "q": "Tuzak nedir / hakkında ne biliyorsunuz?",
+        "a": "Vilayet Nizamnamesi 2. Mahmut değil, Sultan Abdülaziz dönemidir! (2024 Lisans Sorusu)."
+      },
+      {
+        "q": "Doğru/Yanlış: 4. Eyalet Çeşitleri (Mantık Kur, Ezberleme!)",
+        "a": "Doğru. 4. Eyalet Çeşitleri (Mantık Kur, Ezberleme!)"
+      },
+      {
+        "q": "Tımar sistemi nedir?",
+        "a": "Merkeze yakındır (Anadolu, Rumeli). Maaş yerine toprak verilir. Cebelü (asker) yetişir."
+      },
+      {
+        "q": "Salyaneli (İltizam Uygulanan) nedir / hakkında ne biliyorsunuz?",
+        "a": "Merkeze uzaktır (Mısır, Cezayir, Tunus). Maaşlar nakit ödenir. Vergiyi Mültezim toplar."
+      },
+      {
+        "q": "Doğru/Yanlış: İmtiyazlı (Özel):",
+        "a": "Doğru. İmtiyazlı (Özel):"
+      },
+      {
+        "q": "Hicaz nedir / hakkında ne biliyorsunuz?",
+        "a": "Mekke-Medine. Vergi ve asker yok! (Başımızın tacı)."
+      },
+      {
+        "q": "Kırım nedir / hakkında ne biliyorsunuz?",
+        "a": "Vergi az, asker var. Hanedan biterse taht Kırım sülalesinindir."
+      },
+      {
+        "q": "Eflak-Boğdan-Erdel nedir / hakkında ne biliyorsunuz?",
+        "a": "Başındakine Voyvoda denir. Buraya Memleketeyn denir."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Ekonomik ve Sosyal Hayatın \"Gizli\" Kahramanları",
+        "a": "Doğru. 5. Ekonomik ve Sosyal Hayatın \"Gizli\" Kahramanları"
+      },
+      {
+        "q": "Muhtesip nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı'nın zabıtası. Narh (fiyat) belirler, kaliteyi ölçer."
+      },
+      {
+        "q": "Kapan nedir / hakkında ne biliyorsunuz?",
+        "a": "Toptancı halidir. (Un Kapanı, Yağ Kapanı)."
+      },
+      {
+        "q": "Menzil nedir / hakkında ne biliyorsunuz?",
+        "a": "Haberleşme hattıdır. Atların değiştiği duraklardır."
+      },
+      {
+        "q": "Derbent nedir / hakkında ne biliyorsunuz?",
+        "a": "Geçitlerin OGS/HGS'sidir; güvenliği sağlar."
+      },
+      {
+        "q": "Mekkari nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı'nın nakliye kamyoncularıdır."
+      },
+      {
+        "q": "Ehli Hibre nedir / hakkında ne biliyorsunuz?",
+        "a": "Bilirkişi. Malın kalitesine \"olur\" veren adam."
+      },
+      {
+        "q": "Zimem Defteri nedir / hakkında ne biliyorsunuz?",
+        "a": "Gizli hayırseverlik. Borçluyu da ödeyeni de kimse bilmez. (İbadetin gizlisi makbuldür)."
+      },
+      {
+        "q": "Doğru/Yanlış: 6. İstanbul'un Özel Yönetimi",
+        "a": "Doğru. 6. İstanbul'un Özel Yönetimi"
+      },
+      {
+        "q": "Doğru/Yanlış: Belediye Başkanı = Şehremini.",
+        "a": "Doğru. Belediye Başkanı = Şehremini."
+      },
+      {
+        "q": "Doğru/Yanlış: Adalet Bakanı = Taht Kadısı.",
+        "a": "Doğru. Adalet Bakanı = Taht Kadısı."
+      },
+      {
+        "q": "Yeniçeriler ile ilgili şu bilgi nedir?",
+        "a": "Doğru. Güvenlik = Yeniçeri Ağası."
+      },
+      {
+        "q": "Garp Ocakları ne demektir?",
+        "a": "\"Tunus. Cezayir, Trablusgarp.\",\"Uzak, salyaneli eyaletler grubu.\""
+      },
+      {
+        "q": "İltizam ne demektir?",
+        "a": "Vergi ihalesi.. Devletin sıcak para ihtiyacı için ihaleye çıkması."
+      },
+      {
+        "q": "Mültezim ne demektir?",
+        "a": "İltizamı kazanan kişi.. Vergiyi toplayan mülk sahibi/zengin."
+      },
+      {
+        "q": "Narh ne demektir?",
+        "a": "Sabit fiyat belirleme.. Tüketiciyi korumak için yapılan fiyat müdahalesi."
+      },
+      {
+        "q": "Bedesten ne demektir?",
+        "a": "\"Kapalı. lüks çarşı.\",Kuyumcu ve değerli kumaş satılan yer."
+      },
+      {
+        "q": "Arasta ne demektir?",
+        "a": "Karşılıklı dükkanlar dizisi.. Genelde aynı esnaf grubunun bulunduğu sokak."
+      },
+      {
+        "q": "Karye ne demektir?",
+        "a": "Köy.. Osmanlı'daki en küçük yerleşim birimi."
+      },
+      {
+        "q": "Zımmi ne demektir?",
+        "a": "Korunan azınlık.. Osmanlı tebaası olan Hristiyan ve Yahudiler."
+      },
+      {
+        "q": "Bedergah ne demektir?",
+        "a": "Kapıya çıkma. Acemi birliğinden Yeniçeri ocağına geçiş."
+      },
+      {
+        "q": "Ulufe ne demektir?",
+        "a": "3 aylık maaş. Kapıkulu askerlerinin devletten aldığı maaş."
+      },
+      {
+        "q": "Cebelü ne demektir?",
+        "a": "Atlı asker. Tımar sahibinin yetiştirmekle yükümlü olduğu asker."
+      },
+      {
+        "q": "Voynuk ne demektir?",
+        "a": "Gayrimüslim seyis. Ordunun atlarına bakan Hristiyan hizmetli sınıfı."
+      },
+      {
+        "q": "Gülbank ne demektir?",
+        "a": "Askeri Dua. Mehter eşliğinde okunan Yeniçeri duası."
+      },
+      {
+        "q": "Pençik ne demektir?",
+        "a": "Beşte bir. Savaş esirlerinin beşte birinin asker yapılması."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Deniz ve Hava Kuvvetleri",
+        "a": "Doğru. 1. Deniz ve Hava Kuvvetleri"
+      },
+      {
+        "q": "Donanma nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk tersane Karamürsel, en büyüğü Haliç."
+      },
+      {
+        "q": "Donanma Yangınları: İnebahtı (Haçlı) ne demektir?",
+        "a": "Çeşme (Rus). Navarin (Haçlı), Sinop (Rus). İ-ÇE-NA-Sİ olarak kodla!"
+      },
+      {
+        "q": "Hava Kuvvetleri nedir / hakkında ne biliyorsunuz?",
+        "a": "1911'de Mahmut Şevket Paşa kurdu. (Trablusgarp Savaşı dönemi)."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Kapıkulu (Merkez) Ordusu - (Bordo Bereliler)",
+        "a": "Doğru. 2. Kapıkulu (Merkez) Ordusu - (Bordo Bereliler)"
+      },
+      {
+        "q": "Sistem nedir / hakkında ne biliyorsunuz?",
+        "a": "Pençik (5'te 1) ve Devşirme ile oluşur."
+      },
+      {
+        "q": "Özellikleri: Maaşlıdır (Ulufe) ne demektir?",
+        "a": "Bahşişlidir (Cülus). Gayrimüslim çocuklarından seçilir, sayıları az ama etkileri büyüktür."
+      },
+      {
+        "q": "Piyadeler: Acemi Oğlanlar (Okul) ne demektir?",
+        "a": "Yeniçeri (Asıl güç). Cebeci (Silah tamir), Lağımcı (Tünelci), Humbaracı (Bombacı)."
+      },
+      {
+        "q": "Süvariler (Altı Bölük Halkı): Sipah ne demektir?",
+        "a": "Silahtar. Sağ-Sol Ulufeci, Sağ-Sol Garip. (Padişahı, sancağı ve hazineyi korurlar)."
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Eyalet Askerleri - (Asıl Vurucu Güç)",
+        "a": "Doğru. 3. Eyalet Askerleri - (Asıl Vurucu Güç)"
+      },
+      {
+        "q": "Tımar sistemi nedir?",
+        "a": "Ordunun en kalabalık, Türk ve bedava kısmıdır. Toprağa bağlıdırlar. Yetiştirdikleri askere Cebelü denir."
+      },
+      {
+        "q": "Doğru/Yanlış: Yardımcılar:",
+        "a": "Doğru. Yardımcılar:"
+      },
+      {
+        "q": "Akıncılar kimlerdir?",
+        "a": "Sınır boylarının kartalları. (Malkoçoğlu)."
+      },
+      {
+        "q": "Deliler nedir / hakkında ne biliyorsunuz?",
+        "a": "Korkusuzlar, mermer tokatlayanlar."
+      },
+      {
+        "q": "Sakalar nedir / hakkında ne biliyorsunuz?",
+        "a": "Su taşıyanlar."
+      },
+      {
+        "q": "Turnalar nedir / hakkında ne biliyorsunuz?",
+        "a": "Haberciler."
+      },
+      {
+        "q": "Azaplar nedir / hakkında ne biliyorsunuz?",
+        "a": "Bekar ve Öncü birlikler."
+      },
+      {
+        "q": "Toprak/Tımar sistemi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 4. Tımar Sistemi (Vazgeçilmez Özet)"
+      },
+      {
+        "q": "Doğru/Yanlış: Tımar = Hazineden para çıkmadan dev bir ordu kurmak + Üretimde süreklilik + Taşrada güvenlik + Merkezi otorite.",
+        "a": "Doğru. Tımar = Hazineden para çıkmadan dev bir ordu kurmak + Üretimde süreklilik + Taşrada güvenlik + Merkezi otorite."
+      },
+      {
+        "q": "Dikkat: Tüfek icat oldu ne demektir?",
+        "a": "mertlik bozuldu! Ateşli silahlar Tımarlı Sipahilerin önemini azaltırken. pahalı Yeniçerilerin sayısını artırdı; bu da hazineyi çökertti."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Askeri Terimler ve Maneviyat",
+        "a": "Doğru. 5. Askeri Terimler ve Maneviyat"
+      },
+      {
+        "q": "Gülbank nedir / hakkında ne biliyorsunuz?",
+        "a": "Yeniçerilerin meşhur askeri duasıdır."
+      },
+      {
+        "q": "Bedergah nedir / hakkında ne biliyorsunuz?",
+        "a": "Acemilikten ustalığa (Yeniçeriliğe) geçiş törenidir."
+      },
+      {
+        "q": "Esame nedir / hakkında ne biliyorsunuz?",
+        "a": "Yeniçerilerin isimlerinin yazıldığı defterdir."
+      },
+      {
+        "q": "Miri ne demektir?",
+        "a": "Devlete ait. Kamu mülkiyeti."
+      },
+      {
+        "q": "Mültezim ne demektir?",
+        "a": "İltizam sahibi. Vergi toplayıcı (ihale kazanan)."
+      },
+      {
+        "q": "Dizdar ne demektir?",
+        "a": "Kale Muhafızı. Ocaklık topraklarından geçinen görevli."
+      },
+      {
+        "q": "Vakfiye ne demektir?",
+        "a": "Vakıf senedi. Vakıf kuruluş belgesi."
+      },
+      {
+        "q": "Cebelü ne demektir?",
+        "a": "Atlı Asker. Tımar askerinin profesyonel adı."
+      },
+      {
+        "q": "Ayan ne demektir?",
+        "a": "Yerel Eşraf. İltizamla güçlenen taşra zenginleri."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Mülkiyet Meselesi (Miri vs. Mülk)",
+        "a": "Doğru. 1. Mülkiyet Meselesi (Miri vs. Mülk)"
+      },
+      {
+        "q": "Miri Toprak nedir / hakkında ne biliyorsunuz?",
+        "a": "Mülkiyeti Devlete aittir. %99 böyledir. Amaç: Özel mülkiyeti (feodaliteyi) engellemek."
+      },
+      {
+        "q": "Mülk Toprak nedir / hakkında ne biliyorsunuz?",
+        "a": "Kişiye aittir. Öşriye (Müslüman) ve Haraciye (Gayrimüslim) olarak ikiye ayrılır."
+      },
+      {
+        "q": "Ev ne demektir?",
+        "a": "bahçe. ağıl gibi küçük yerler mülk olabilir ama koca koca ovalar (saban giren yerler) asla mülk olmaz, devletindir!"
+      },
+      {
+        "q": "Dirlik sistemi nedir?",
+        "a": "2. Dirlik Toprakları (Maaş Karşılığı - Hazreti Tımar)"
+      },
+      {
+        "q": "Has nedir / hakkında ne biliyorsunuz?",
+        "a": "100.000+ akçe (Padişaha ve üst düzey yöneticilere)."
+      },
+      {
+        "q": "Zeamet nedir / hakkında ne biliyorsunuz?",
+        "a": "20.000 - 100.000 akçe (Orta düzey memura)."
+      },
+      {
+        "q": "Tımar sistemi nedir?",
+        "a": "3.000 - 20.000 akçe (Asker ve memura)."
+      },
+      {
+        "q": "Önemli nedir / hakkında ne biliyorsunuz?",
+        "a": "Her 3.000 akçe için Cebelü (atlı asker) yetişir."
+      },
+      {
+        "q": "Toprak/Tımar sistemi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 3. Tımar Sistemi (Vazgeçilmez Özet)"
+      },
+      {
+        "q": "Olay: Devlet toprağı köylüye verir ne demektir?",
+        "a": "köylü eker biçer. vergisini oradaki askere (Sipahi) verir."
+      },
+      {
+        "q": "Faydalar: Hazineye yük olmadan ordu kurulur ne demektir?",
+        "a": "üretimde süreklilik sağlanır (çiftbozan vergisi korkusuyla!). asayiş yerinde sağlanır, merkezi otorite köye kadar gider."
+      },
+      {
+        "q": "İPUCU nedir / hakkında ne biliyorsunuz?",
+        "a": "Tımar bozulursa İltizam yaygınlaşır. İltizam yaygınlaşırsa sıcak para ihtiyacı artmış demektir!"
+      },
+      {
+        "q": "Mukataa nedir?",
+        "a": "Geliri doğrudan Hazineye gider. İltizamla işletilir."
+      },
+      {
+        "q": "Vakıf sistemi nedir?",
+        "a": "Sosyal hizmetler içindir. (Sağlık, Eğitim). Mütevelli yönetir."
+      },
+      {
+        "q": "Paşmaklık nedir / hakkında ne biliyorsunuz?",
+        "a": "Padişahın eşi ve kızlarına (Saray kadınlarına)."
+      },
+      {
+        "q": "Ocaklık nedir / hakkında ne biliyorsunuz?",
+        "a": "Kale muhafızları (Dizdar) ve tersane giderlerine."
+      },
+      {
+        "q": "Yurtluk nedir / hakkında ne biliyorsunuz?",
+        "a": "Sınır boylarındaki Akıncılara."
+      },
+      {
+        "q": "Arpalık nedir / hakkında ne biliyorsunuz?",
+        "a": "Emekli maaşı veya ek ödeme."
+      },
+      {
+        "q": "Mevat: Ölü ne demektir?",
+        "a": "verimsiz toprak (Çöl. bataklık)."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Toprak Terimleri",
+        "a": "Doğru. 5. Toprak Terimleri"
+      },
+      {
+        "q": "Çiftbozan nedir / hakkında ne biliyorsunuz?",
+        "a": "Toprağı 3 yıl ekmeyenden alınan \"akıllı ol\" vergisidir."
+      },
+      {
+        "q": "İltizam nedir / hakkında ne biliyorsunuz?",
+        "a": "Vergi ihalesi. Kazanan Mültezim'dir. Mültezimler ilerde Ayan (yerel zengin) olur."
+      },
+      {
+        "q": "Gurebahane-i Laklakan nedir / hakkında ne biliyorsunuz?",
+        "a": "Vakıf kültürünün zirvesi; düşkün leylekler hastanesi."
+      },
+      {
+        "q": "Rüsumat ne demektir?",
+        "a": "Vergiler. Devletin genel vergi gelirleri."
+      },
+      {
+        "q": "Mültezim ne demektir?",
+        "a": "İltizamcı. Vergi ihalesini kazanan girişimci."
+      },
+      {
+        "q": "Emtia ne demektir?",
+        "a": "Mallar. Ticarete konu olan ürünler."
+      },
+      {
+        "q": "Aşar ne demektir?",
+        "a": "Onda bir. Müslüman köylünün verdiği ürün vergisi."
+      },
+      {
+        "q": "Muhassıl ne demektir?",
+        "a": "Vergi memuru. Tanzimat sonrası kurulan Muhassıllık Meclisleri görevlisi."
+      },
+      {
+        "q": "Duyun-u Umumiye ne demektir?",
+        "a": "Genel Borçlar. 1881'de kurulan borç idaresi."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Ekonomik İlkeler (Soru Bankası Favorileri)",
+        "a": "Doğru. 1. Ekonomik İlkeler (Soru Bankası Favorileri)"
+      },
+      {
+        "q": "İaşecilik nedir / hakkında ne biliyorsunuz?",
+        "a": "Piyasada mal olsun, halkın karnı doysun. (Arz-talep dengesi)."
+      },
+      {
+        "q": "Gelenekçilik nedir / hakkında ne biliyorsunuz?",
+        "a": "Mevcut düzeni koru, \"icat çıkarma\"."
+      },
+      {
+        "q": "Fiskalizm nedir / hakkında ne biliyorsunuz?",
+        "a": "Gideri kıs, geliri artır. (Pintilik seviyesinde hazine korumacılığı)."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Para ve Hazine",
+        "a": "Doğru. 2. Para ve Hazine"
+      },
+      {
+        "q": "Defterdar kimdir?",
+        "a": "Hazinenin anahtarı onda. Padişahın malının mutlak vekili."
+      },
+      {
+        "q": "Siyakat nedir / hakkında ne biliyorsunuz?",
+        "a": "Maliyenin şifreli yazısı. (Ekonomik sırlar dışarı sızmasın diye)."
+      },
+      {
+        "q": "Paralar: Mangır (Bakır/Osman) ne demektir?",
+        "a": "Akçe (Gümüş/Orhan). Sultani (Altın/Fatih), Kaime (Kağıt/Abdülmecid)."
+      },
+      {
+        "q": "Doğru/Yanlış: Yavuz Sultan Selim hazineyi doldurup mührünü vuran \"tek\" padişahtır.",
+        "a": "Doğru. Yavuz Sultan Selim hazineyi doldurup mührünü vuran \"tek\" padişahtır."
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Borçlanma ve İflas",
+        "a": "Doğru. 3. Borçlanma ve İflas"
+      },
+      {
+        "q": "Esham nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk iç borçlanma senetleri. (3. Mustafa hazırladı, 1. Abdülhamid uyguladı)."
+      },
+      {
+        "q": "Dış Borç nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk kez Kırım Savaşı'nda İngiltere'den alındı. (Abdülmecid)."
+      },
+      {
+        "q": "Duyun-u Umumiye nedir / hakkında ne biliyorsunuz?",
+        "a": "Genel Borçlar İdaresi. Osmanlı'nın ekonomik bağımsızlığını kaybettiği \"iflas\" kurumudur. (2. Abdülhamid dönemi - Muharrem Kararnamesi)."
+      },
+      {
+        "q": "Osmanlı hukuku hangi kaynaklardan oluşur?",
+        "a": "4. Vergi Sistemi (Şer'i ve Örfi)"
+      },
+      {
+        "q": "Şer'i (İslam): Öşür (Müslüman-Toprak) ne demektir?",
+        "a": "Haraç (Gayrimüslim-Toprak). Cizye (Gayrimüslim erkek-Askerlik yapmama bedeli)."
+      },
+      {
+        "q": "Doğru/Yanlış: Örfi (Padişah):",
+        "a": "Doğru. Örfi (Padişah):"
+      },
+      {
+        "q": "Avarız nedir / hakkında ne biliyorsunuz?",
+        "a": "Olağanüstü hal vergisi. (Savaş, deprem gibi \"ariza\"larda)."
+      },
+      {
+        "q": "Çiftbozan nedir / hakkında ne biliyorsunuz?",
+        "a": "Toprağı 3 yıl ekmeyene ceza vergisi. (Üretimde süreklilik için)."
+      },
+      {
+        "q": "Anam (Ağnam) nedir / hakkında ne biliyorsunuz?",
+        "a": "Küçükbaş hayvan vergisi. (1. TBMM'nin ilk kanunudur)."
+      },
+      {
+        "q": "Cerime nedir / hakkında ne biliyorsunuz?",
+        "a": "Suçlulardan alınan \"cereme\" vergisi."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Ekonomik Kavramlar",
+        "a": "Doğru. 5. Ekonomik Kavramlar"
+      },
+      {
+        "q": "Merkantilizm nedir / hakkında ne biliyorsunuz?",
+        "a": "Zenginliği \"altın ve gümüş\" sayan Avrupa sistemi. Osmanlı'yı sarsmıştır."
+      },
+      {
+        "q": "Tağşiş/Kırpma nedir / hakkında ne biliyorsunuz?",
+        "a": "Paranın ayarıyla oynamak, içine değersiz maden katmak (Devalüasyon)."
+      },
+      {
+        "q": "İltizam nedir / hakkında ne biliyorsunuz?",
+        "a": "Vergi toplama ihalesi. (Nakit para ihtiyacı için)."
+      },
+      {
+        "q": "Müsadere nedir / hakkında ne biliyorsunuz?",
+        "a": "Haksız kazanca veya ölen memurun malına devletin el koyması. (Özel mülkiyeti engeller, merkezi otoriteyi artırır)."
+      },
+      {
+        "q": "Gedik ne demektir?",
+        "a": "Dükkan açma ruhsatı. Lonca teşkilatında dükkan açma yetkisi."
+      },
+      {
+        "q": "Narh ne demektir?",
+        "a": "Sabit fiyat. Piyasada fiyat dalgalanmasını önleme."
+      },
+      {
+        "q": "İcazet ne demektir?",
+        "a": "Diploma / Onay. Meslek eğitimini tamamlayana verilen belge."
+      },
+      {
+        "q": "Kethüda ne demektir?",
+        "a": "Esnaf temsilcisi. Loncayı devlet nezdinde temsil eden kişi."
+      },
+      {
+        "q": "Yiğitbaşı ne demektir?",
+        "a": "Disiplin amiri. Loncada hammadde dağıtan ve disiplini sağlayan."
+      },
+      {
+        "q": "Münferit ne demektir?",
+        "a": "Tekel (Yedi-i Vahit). Devletin bazı mallar üzerindeki tekeli."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Lonca Teşkilatı (Esnaf Dayanışması)",
+        "a": "Doğru. 1. Lonca Teşkilatı (Esnaf Dayanışması)"
+      },
+      {
+        "q": "Köken: Abbasi'de Fütüvvet ne demektir?",
+        "a": "Selçuklu'da Ahilik. Osmanlı'da Lonca."
+      },
+      {
+        "q": "Fark nedir / hakkında ne biliyorsunuz?",
+        "a": "Ahilikte sadece Müslümanlar varken, Loncada Gayrimüslimler de üye olabilir."
+      },
+      {
+        "q": "Hiyerarşi nedir / hakkında ne biliyorsunuz?",
+        "a": "Yamak → Çırak → Kalfa → Usta. (Mesleki eğitim ve kalite birliği sağlar)."
+      },
+      {
+        "q": "Doğru/Yanlış: Lonca'nın temel amacı Arz-Talep Dengesini korumaktır. (İşsizliği ve haksız rekabeti engellemek için).",
+        "a": "Doğru. Lonca'nın temel amacı Arz-Talep Dengesini korumaktır. (İşsizliği ve haksız rekabeti engellemek için)."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Lonca Kavramları (Ezberleme, Anla!)",
+        "a": "Doğru. 2. Lonca Kavramları (Ezberleme, Anla!)"
+      },
+      {
+        "q": "Gedik nedir?",
+        "a": "Dükkan açma ruhsatı / izni. (Isparta'daki çiğ köfteci örneğini hatırla!)."
+      },
+      {
+        "q": "Narh sistemi nedir?",
+        "a": "Devletin fiyatları belirlemesi (Tavan-Taban fiyat). Tüketiciyi korur."
+      },
+      {
+        "q": "Pabucu Dama Atılmak nedir / hakkında ne biliyorsunuz?",
+        "a": "Kalitesiz mal üreten esnafın cezalandırılması (Dükkan kapatma)."
+      },
+      {
+        "q": "İcazet/Temessük nedir / hakkında ne biliyorsunuz?",
+        "a": "Mesleki yeterlilik belgesi, diplomadır."
+      },
+      {
+        "q": "Pir/Şeyh nedir / hakkında ne biliyorsunuz?",
+        "a": "Loncanın manevi ve idari lideri."
+      },
+      {
+        "q": "Kethüda nedir / hakkında ne biliyorsunuz?",
+        "a": "Loncanın devletle ilişkilerini yürüten temsilci."
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Ekonomik Çöküşün Kilometre Taşları",
+        "a": "Doğru. 3. Ekonomik Çöküşün Kilometre Taşları"
+      },
+      {
+        "q": "Kapitülasyonlar nedir?",
+        "a": "Sadece ekonomik değil; adli, idari ve hukuki ayrıcalıklardır. (Fransız hırsız örneği!)."
+      },
+      {
+        "q": "İPUCU nedir / hakkında ne biliyorsunuz?",
+        "a": "Mustafa Kemal' in Lozan' da \"300-400 yıllık sorun\" dediği bela budur."
+      },
+      {
+        "q": "Baltalimanı Ticaret Sözleşmesi (1838) nedir / hakkında ne biliyorsunuz?",
+        "a": "İngiltere'ye verilen dev imtiyaz. Osmanlı, Avrupa'nın \"açık pazarı ve yarı sömürgesi\" oldu. Yerli esnaf (Lonca) bitti!"
+      },
+      {
+        "q": "Doğru/Yanlış: 4. Bankacılık ve Finans (Kronolojik)",
+        "a": "Doğru. 4. Bankacılık ve Finans (Kronolojik)"
+      },
+      {
+        "q": "Bank-ı Dersaadet nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı'nın ilk bankasıdır. (Kısa sürede battı)."
+      },
+      {
+        "q": "Bank-ı Osmani (Bank-ı Osmani-i Şahane) nedir / hakkında ne biliyorsunuz?",
+        "a": "İngiliz-Fransız ortaklı, para basma yetkisi olan bankadır. Osmanlı'nın \"Merkez Bankası\" gibidir."
+      },
+      {
+        "q": "Doğru/Yanlış: Ziraat Bankası (1888):",
+        "a": "Doğru. Ziraat Bankası (1888):"
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Abdülhamid kurmuştur.",
+        "a": "Doğru. 2. Abdülhamid kurmuştur."
+      },
+      {
+        "q": "Kökeni nedir / hakkında ne biliyorsunuz?",
+        "a": "Memleket/Menafi Sandıkları (Mithat Paşa)."
+      },
+      {
+        "q": "Şu konuyu açıklayın: Ziraat Bankası Cumhuriyet dönemi veya İttihat Terakki kuruluşu değildir! Atatürk...",
+        "a": "Ziraat Bankası Cumhuriyet dönemi veya İttihat Terakki kuruluşu değildir! Atatürk döneminde açılmamıştır, geliştirilmiştir."
+      },
+      {
+        "q": "İtibar-ı Milli nedir / hakkında ne biliyorsunuz?",
+        "a": "İttihat ve Terakki'nin milli bankasıdır."
+      },
+      {
+        "q": "Osmanlı eğitim sistemi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 1. Eğitimde Düzen ve Birlik"
+      },
+      {
+        "q": "Durum: Osmanlı'da eğitimde birlik yoktur. (Medrese ne demektir?",
+        "a": "Enderun. yabancı ve azınlık okulları bir arada)."
+      },
+      {
+        "q": "Doğru/Yanlış: Birlik Ne Zaman Geldi? 3 Mart 1924 Tevhid-i Tedrisat Kanunu ile.",
+        "a": "Doğru. Birlik Ne Zaman Geldi? 3 Mart 1924 Tevhid-i Tedrisat Kanunu ile."
+      },
+      {
+        "q": "Örgün Eğitim nedir / hakkında ne biliyorsunuz?",
+        "a": "Okulda yapılan (Medrese, Rüşdiye)."
+      },
+      {
+        "q": "Yaygın Eğitim: Hayatın içinde (Cami ne demektir?",
+        "a": "Tekke. Lonca)."
+      },
+      {
+        "q": "Osmanlı eğitim sistemi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 2. Medrese Kültürü (Klasik Eğitim)"
+      },
+      {
+        "q": "İlk Medrese nedir?",
+        "a": "İznik Orhaniyesi (Orhan Gazi)."
+      },
+      {
+        "q": "İlk Müderris (Profesör) nedir / hakkında ne biliyorsunuz?",
+        "a": "Davud-i Kayseri."
+      },
+      {
+        "q": "Sahn-ı Seman nedir / hakkında ne biliyorsunuz?",
+        "a": "Fatih' in açtığı dünya çapındaki üniversite."
+      },
+      {
+        "q": "İcazetname nedir / hakkında ne biliyorsunuz?",
+        "a": "Diplomanın adı."
+      },
+      {
+        "q": "Beşik Uleması nedir / hakkında ne biliyorsunuz?",
+        "a": "\"Alimin oğlu alimdir\" torpili; eğitimi bitiren bela!"
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Modernleşme ve Yeni Okullar",
+        "a": "Doğru. 3. Modernleşme ve Yeni Okullar"
+      },
+      {
+        "q": "Hendesehane nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk Batı tarzı askeri teknik okul (1. Mahmut)."
+      },
+      {
+        "q": "Mühendishane-i Bahr-ı Hümayun nedir / hakkında ne biliyorsunuz?",
+        "a": "Denizcilik okulu (1. Abdülhamid)."
+      },
+      {
+        "q": "Mekteb-i Maarif-i Adliye nedir / hakkında ne biliyorsunuz?",
+        "a": "2. Mahmut'un memur okulu (Enderun yerine)."
+      },
+      {
+        "q": "Darülfünun nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk modern üniversite (İstanbul Üniversitesi'nin atası)."
+      },
+      {
+        "q": "Darülmuallimat nedir / hakkında ne biliyorsunuz?",
+        "a": "Kız öğretmen okulu. (Müennes \"at\" ekinden kodla)."
+      },
+      {
+        "q": "Sanayi-i Nefise nedir / hakkında ne biliyorsunuz?",
+        "a": "Güzel sanatlar okulu (Osman Hamdi Bey)."
+      },
+      {
+        "q": "Doğru/Yanlış: 4. Sanat ve Sosyal Hizmet Okulları",
+        "a": "Doğru. 4. Sanat ve Sosyal Hizmet Okulları"
+      },
+      {
+        "q": "Darülbedayi nedir / hakkında ne biliyorsunuz?",
+        "a": "Tiyatro okulu."
+      },
+      {
+        "q": "Darülelhan nedir / hakkında ne biliyorsunuz?",
+        "a": "Konservatuar / Müzik okulu (Nağmeler evi)."
+      },
+      {
+        "q": "Darüleytam nedir / hakkında ne biliyorsunuz?",
+        "a": "Yetimler evi (Yetim mektebi)."
+      },
+      {
+        "q": "Himaye-i Etfal nedir / hakkında ne biliyorsunuz?",
+        "a": "Çocuk Esirgeme Kurumu."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Çocuklara Özel Gelenek",
+        "a": "Doğru. 5. Çocuklara Özel Gelenek"
+      },
+      {
+        "q": "Bedi Besmele (Amin Alayı) nedir / hakkında ne biliyorsunuz?",
+        "a": "Çocukların 4 yaş 4 ay 4 günlükken eğitime başladığı ilk tören. (Milyonluk beyin datası o gün yüklenir!)."
+      },
+      {
+        "q": "Tereke ne demektir?",
+        "a": "Miras kayıtları. Vefat eden kişinin mal dökümü."
+      },
+      {
+        "q": "Naip ne demektir?",
+        "a": "Kadı vekili. Taşrada kadı adına karar veren kişi."
+      },
+      {
+        "q": "Müsadere ne demektir?",
+        "a": "Mala el koyma. Haksız kazancın engellenmesi."
+      },
+      {
+        "q": "Berat ne demektir?",
+        "a": "Atama belgesi. Dikey hareketliliğin anahtarı."
+      },
+      {
+        "q": "Ceride ne demektir?",
+        "a": "Gazete. Ceride-i Mehakim (Yargı gazetesi)."
+      },
+      {
+        "q": "Surre ne demektir?",
+        "a": "Kutsal hediye. Hicaz bölgesine gönderilen yardımlar."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Hukukun Temelleri",
+        "a": "Doğru. 1. Hukukun Temelleri"
+      },
+      {
+        "q": "Durum: Osmanlı'da hukukta birlik yoktur. (Şer'i ne demektir?",
+        "a": "Örfi. Cemaat, Konsolosluk mahkemeleri bir arada)."
+      },
+      {
+        "q": "Doğru/Yanlış: Birlik Ne Zaman Geldi? 1926 Türk Medeni Kanunu (İsviçre'den alındı) ile sağlandı.",
+        "a": "Doğru. Birlik Ne Zaman Geldi? 1926 Türk Medeni Kanunu (İsviçre'den alındı) ile sağlandı."
+      },
+      {
+        "q": "Osmanlı hukuku hangi kaynaklardan oluşur?",
+        "a": "İslam hukuku (Kadı bakar)."
+      },
+      {
+        "q": "Osmanlı hukuku hangi kaynaklardan oluşur?",
+        "a": "Töre ve Padişah emirleri (Nişancı uzmanıdır)."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Adalet Mekanizması (Kadı ve Mahkemeler)",
+        "a": "Doğru. 2. Adalet Mekanizması (Kadı ve Mahkemeler)"
+      },
+      {
+        "q": "İlk Kadı nedir / hakkında ne biliyorsunuz?",
+        "a": "Dursun Fakih."
+      },
+      {
+        "q": "Doğru/Yanlış: Adalet Bakanı: Kazasker.",
+        "a": "Doğru. Adalet Bakanı: Kazasker."
+      },
+      {
+        "q": "Kadı'nın Özelliği nedir / hakkında ne biliyorsunuz?",
+        "a": "Sadece yargıç değil; noter, belediye başkanı ve denetçidir."
+      },
+      {
+        "q": "Naip nedir / hakkında ne biliyorsunuz?",
+        "a": "Kadı vekili. (Adaletin bozulma sebeplerinden biri)."
+      },
+      {
+        "q": "Şer'iye Sicili nedir / hakkında ne biliyorsunuz?",
+        "a": "Mahkeme tutanakları."
+      },
+      {
+        "q": "Tereke Defteri nedir / hakkında ne biliyorsunuz?",
+        "a": "Miras kayıtları. Miras denince terekeyi yapıştır!"
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Mahkeme Çeşitleri (İkilikler)",
+        "a": "Doğru. 3. Mahkeme Çeşitleri (İkilikler)"
+      },
+      {
+        "q": "Cemaat Mahkemesi nedir / hakkında ne biliyorsunuz?",
+        "a": "Gayrimüslimler için."
+      },
+      {
+        "q": "Konsolosluk Mahkemesi nedir / hakkında ne biliyorsunuz?",
+        "a": "Yabancı devlet vatandaşları (Kapitülasyon) için."
+      },
+      {
+        "q": "Nizamiye Mahkemesi nedir / hakkında ne biliyorsunuz?",
+        "a": "Tanzimat sonrası karma (Müslüman-Gayrimüslim) davalar için."
+      },
+      {
+        "q": "Doğru/Yanlış: 4. Modern Yüksek Mahkemelerin Osmanlı Karşılıkları",
+        "a": "Doğru. 4. Modern Yüksek Mahkemelerin Osmanlı Karşılıkları"
+      },
+      {
+        "q": "Doğru/Yanlış: Danıştay = Şuray-ı Devlet.",
+        "a": "Doğru. Danıştay = Şuray-ı Devlet."
+      },
+      {
+        "q": "Divan-ı Hümayun ile ilgili şu bilgi nedir?",
+        "a": "Doğru. Yargıtay = Divan-ı Ahkam-ı Adliye."
+      },
+      {
+        "q": "Doğru/Yanlış: Sayıştay = Meclis-i Ali Muhasebat.",
+        "a": "Doğru. Sayıştay = Meclis-i Ali Muhasebat."
+      },
+      {
+        "q": "Doğru/Yanlış: 5. Toplumsal Hareketlilik",
+        "a": "Doğru. 5. Toplumsal Hareketlilik"
+      },
+      {
+        "q": "Yatay Hareketlilik: Göç etmektir. (Büyük Kaçgun ne demektir?",
+        "a": "İskan. Tehcir)."
+      },
+      {
+        "q": "Dikey Hareketlilik nedir / hakkında ne biliyorsunuz?",
+        "a": "Statü atlamaktır. (Reayadan askeri sınıfa geçmek)."
+      },
+      {
+        "q": "Liyakat nedir / hakkında ne biliyorsunuz?",
+        "a": "Statü atlamanın tek şartı (Mülakat değil, liyakat!)."
+      },
+      {
+        "q": "Müsadere nedir / hakkında ne biliyorsunuz?",
+        "a": "Devletin mala el koyması. (2. Mahmut kaldırdı; özel mülkiyet güvenceye alındı)."
+      },
+      {
+        "q": "Vaka-nüvis ne demektir?",
+        "a": "Olay yazarı. Resmi devlet tarihçisi."
+      },
+      {
+        "q": "Müverrih ne demektir?",
+        "a": "Tarihçi. Tarih ilmiyle uğraşan genel isim."
+      },
+      {
+        "q": "Muallim-i Salis ne demektir?",
+        "a": "Üçüncü Öğretmen. Yanyalı Esad (Aristo tercümeleriyle)."
+      },
+      {
+        "q": "Mecelle ne demektir?",
+        "a": "Yasa Derlemesi. Ahmet Cevdet Paşa'nın yazdığı medeni hukuk."
+      },
+      {
+        "q": "Siham-ı Kaza ne demektir?",
+        "a": "Kader Okları. Şair Nef'i'nin ünlü hiciv eseri."
+      },
+      {
+        "q": "Kısas-ı Enbiya ne demektir?",
+        "a": "Peygamber Hikayeleri. Ahmet Cevdet Paşa'nın dini-tarihi eseri."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Dev Bilim Adamları (Nokta Atışı)",
+        "a": "Doğru. 1. Dev Bilim Adamları (Nokta Atışı)"
+      },
+      {
+        "q": "Ali Kuşçu nedir / hakkında ne biliyorsunuz?",
+        "a": "Astronomi uzmanı, Fatih'in transferi. NASA ayda bir çukura adını verdi."
+      },
+      {
+        "q": "Piri Reis nedir / hakkında ne biliyorsunuz?",
+        "a": "Denizlerin piri. Kitab-ı Bahriye ve Dünya Haritası. (Amerika = Diyar-ı Antilla)."
+      },
+      {
+        "q": "Katip Çelebi nedir / hakkında ne biliyorsunuz?",
+        "a": "Avrupa'daki adı Hacı Kalfa. Eserleri: Keşfü' z Zünun ve Cihan-nüma."
+      },
+      {
+        "q": "Takiyüddin Mehmet nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı'da ilk rasathaneyi kuran astronom (3. Murat)."
+      },
+      {
+        "q": "Sabuncuoğlu Şerafettin nedir / hakkında ne biliyorsunuz?",
+        "a": "Tıp ve cerrahi uzmanı. Ameliyatları resimleyen deha."
+      },
+      {
+        "q": "Akşemsettin nedir / hakkında ne biliyorsunuz?",
+        "a": "Fatih' in hocası, mikrobu (gözle görülmeyen canlıyı) ilk söyleyen."
+      },
+      {
+        "q": "Lagari Hasan Çelebi nedir / hakkında ne biliyorsunuz?",
+        "a": "Roketle uçan ilk insan."
+      },
+      {
+        "q": "Hazarfen Ahmet Çelebi nedir / hakkında ne biliyorsunuz?",
+        "a": "Kanatla uçan ilk insan."
+      },
+      {
+        "q": "Yanyalı Esad nedir / hakkında ne biliyorsunuz?",
+        "a": "Lale Devri'nin **\"Muallim-i Salis\"**i (3. Öğretmen)."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Tarih Yazıcılığı (Vaka-nüvis)",
+        "a": "Doğru. 2. Tarih Yazıcılığı (Vaka-nüvis)"
+      },
+      {
+        "q": "Vaka-nüvis nedir / hakkında ne biliyorsunuz?",
+        "a": "Resmi devlet tarihçisi."
+      },
+      {
+        "q": "İlk nedir / hakkında ne biliyorsunuz?",
+        "a": "Halepli Mustafa Naima."
+      },
+      {
+        "q": "Son nedir / hakkında ne biliyorsunuz?",
+        "a": "Abdurrahman Şeref."
+      },
+      {
+        "q": "Şeyhül Müverrihin nedir / hakkında ne biliyorsunuz?",
+        "a": "Tarihçilerin Kutbu, Halil İnalcık hocamızdır."
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Basın ve Yayın (Gazeteler)",
+        "a": "Doğru. 3. Basın ve Yayın (Gazeteler)"
+      },
+      {
+        "q": "Takvim-i Vekayi nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk RESMİ gazete (2. Mahmut)."
+      },
+      {
+        "q": "Ceride-i Havadis nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk YARI RESMİ gazete (İngiliz Churchill)."
+      },
+      {
+        "q": "Tercüman-ı Ahval nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk ÖZEL gazete (Şinasi ve Agah Efendi)."
+      },
+      {
+        "q": "Diyojen nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk mizah dergisi (Theodor Kasap)."
+      },
+      {
+        "q": "Şükufezar nedir / hakkında ne biliyorsunuz?",
+        "a": "Kadınların çıkardığı çiçek bahçesi (Kadın dergisi)."
+      },
+      {
+        "q": "Doğru/Yanlış: 4. Padişah Mahlasları (Şair İsimleri)",
+        "a": "Doğru. 4. Padişah Mahlasları (Şair İsimleri)"
+      },
+      {
+        "q": "Doğru/Yanlış: Avni = Fatih Sultan Mehmet.",
+        "a": "Doğru. Avni = Fatih Sultan Mehmet."
+      },
+      {
+        "q": "Doğru/Yanlış: Muhibbi = Kanuni Sultan Süleyman (Hürrem'e mektup yazan romantik padişah).",
+        "a": "Doğru. Muhibbi = Kanuni Sultan Süleyman (Hürrem'e mektup yazan romantik padişah)."
+      },
+      {
+        "q": "Doğru/Yanlış: Adli = 2. Murat ve 2. Mahmut.",
+        "a": "Doğru. Adli = 2. Murat ve 2. Mahmut."
+      },
+      {
+        "q": "İstinsah ne demektir?",
+        "a": "El yazısıyla çoğaltma. Hattatların yaptığı fotokopi işlemi."
+      },
+      {
+        "q": "Nakkaş ne demektir?",
+        "a": "Süslemeci / Ressam. Minyatür ve duvar süslemeleri yapan kişi."
+      },
+      {
+        "q": "Müzehhip ne demektir?",
+        "a": "Altınlayıcı. Kitap süsleme (tezhip) ustası."
+      },
+      {
+        "q": "Kündekari ne demektir?",
+        "a": "Ahşap işçiliği. Geometrik ahşap kakma tekniği."
+      },
+      {
+        "q": "Sırça ne demektir?",
+        "a": "Cam. Vitray ve cam işlemeciliği."
+      },
+      {
+        "q": "Malakari ne demektir?",
+        "a": "Alçı süsleme. Tavan ve duvar kabartma sanatı."
+      },
+      {
+        "q": "Doğru/Yanlış: 1. Geleneksel Türk Sanatları (Nokta Atışı)",
+        "a": "Doğru. 1. Geleneksel Türk Sanatları (Nokta Atışı)"
+      },
+      {
+        "q": "Hat nedir / hakkında ne biliyorsunuz?",
+        "a": "Güzel yazı sanatıdır. Üstatları: Şeyh Hamdullah ve Hafız Osman."
+      },
+      {
+        "q": "Minyatür nedir / hakkında ne biliyorsunuz?",
+        "a": "Perspektif yok! Rütbeye göre çizim var. Yapanlara Nakkaş denir. Üstatları: Levni (Lale Devri), Nakkaş Osman, Nigari."
+      },
+      {
+        "q": "Tezhip nedir / hakkında ne biliyorsunuz?",
+        "a": "Altınla süsleme sanatıdır. Yapanlara Müzehhip denir."
+      },
+      {
+        "q": "Ebru nedir / hakkında ne biliyorsunuz?",
+        "a": "Su üzerine resim yapma (Türk kağıdı)."
+      },
+      {
+        "q": "Çini nedir / hakkında ne biliyorsunuz?",
+        "a": "Sırlı toprak süslemesi (İznik ve Kütahya)."
+      },
+      {
+        "q": "Vitray (Sırça) nedir / hakkında ne biliyorsunuz?",
+        "a": "Cam sanatı. En meşhur tekniği Çeşm-i Bülbül (Bülbülün Gözü)."
+      },
+      {
+        "q": "Kündekari nedir / hakkında ne biliyorsunuz?",
+        "a": "Geometrik ahşap işçiliği (Çivisiz)."
+      },
+      {
+        "q": "Doğru/Yanlış: 2. Resim ve Heykel (Modernleşme)",
+        "a": "Doğru. 2. Resim ve Heykel (Modernleşme)"
+      },
+      {
+        "q": "Resim: Fatih (Bellini ve Sinan Bey'e çizdirdi) ne demektir?",
+        "a": "2. Mahmut (Resmini devlet dairelerine astırdı). Şeker Ahmet Paşa (İlk resim sergisi)."
+      },
+      {
+        "q": "Osman Hamdi Bey nedir / hakkında ne biliyorsunuz?",
+        "a": "Müzeciliğin babası. Kaplumbağa Terbiyecisi ve Kur'an Okuyan Kız eserleri meşhurdur."
+      },
+      {
+        "q": "Heykel nedir / hakkında ne biliyorsunuz?",
+        "a": "Kendi heykelini yaptıran tek padişah Sultan Abdülaziz'dir."
+      },
+      {
+        "q": "Doğru/Yanlış: 3. Müzik ve Sahne Sanatları",
+        "a": "Doğru. 3. Müzik ve Sahne Sanatları"
+      },
+      {
+        "q": "Mustafa Buharizade Itri nedir / hakkında ne biliyorsunuz?",
+        "a": "Segah Tekbiri'nin bestekarı. 100 TL'nin arkasındaki adamdır."
+      },
+      {
+        "q": "3. Selim nedir / hakkında ne biliyorsunuz?",
+        "a": "Suzidilara makamını bulan bestekar padişah."
+      },
+      {
+        "q": "Mızıka-i Hümayun nedir / hakkında ne biliyorsunuz?",
+        "a": "Modern bando. Kurucusu Donizetti Paşa (2. Mahmut dönemi)."
+      },
+      {
+        "q": "Darülbedayi nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı Tiyatrosu (1914)."
+      },
+      {
+        "q": "Darülelhan nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı Konservatuarı / Müzik Okulu (1917)."
+      },
+      {
+        "q": "Doğru/Yanlış: 4. Kültürel Semboller (Sınavda Çıkanlar)",
+        "a": "Doğru. 4. Kültürel Semboller (Sınavda Çıkanlar)"
+      },
+      {
+        "q": "Zeki Müren nedir / hakkında ne biliyorsunuz?",
+        "a": "Sanat Güneşi."
+      },
+      {
+        "q": "Türkan Şoray nedir / hakkında ne biliyorsunuz?",
+        "a": "Yeşilçam'ın Sultanı."
+      },
+      {
+        "q": "Tennure nedir / hakkında ne biliyorsunuz?",
+        "a": "Mevlevilerin giydiği kıyafetin adı."
+      },
+      {
+        "q": "Mücellit ne demektir?",
+        "a": "Ciltçi. Kitap kaplayan sanatçı."
+      },
+      {
+        "q": "İstinsah ne demektir?",
+        "a": "Çoğaltma. Hattatların elle fotokopi yapması."
+      },
+      {
+        "q": "Malakari ne demektir?",
+        "a": "Alçı sanatı. Tavan ve duvar süslemesi."
+      },
+      {
+        "q": "Telkari ne demektir?",
+        "a": "Gümüş işleme. Mardin usulü takı sanatı."
+      },
+      {
+        "q": "Nakkaş ne demektir?",
+        "a": "Ressam. Minyatür yapan kişi."
+      },
+      {
+        "q": "Osmanlı mimarisi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 1. Mimari Dönemler ve Karakteristikler"
+      },
+      {
+        "q": "Erken Dönem nedir / hakkında ne biliyorsunuz?",
+        "a": "Bursa ve Edirne odaklıdır. (Hacı Özbek Camii - İlk cami)."
+      },
+      {
+        "q": "Klasik Dönem nedir / hakkında ne biliyorsunuz?",
+        "a": "Mimar Sinan ile zirve yapar. Batı etkisi yoktur! (Süleymaniye, Selimiye)."
+      },
+      {
+        "q": "Geç Dönem (Batı Etkisi) nedir / hakkında ne biliyorsunuz?",
+        "a": "Barok, Rokoko ve Ampir üslupları hakimdir. (Nuruosmaniye Camii - İlk Batı tarzı cami)."
+      },
+      {
+        "q": "Osmanlı mimarisi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 2. Mimar Sinan'ın \"Üç Büyük\" Eseri"
+      },
+      {
+        "q": "Çıraklık nedir / hakkında ne biliyorsunuz?",
+        "a": "Şehzade Camii (İstanbul)."
+      },
+      {
+        "q": "Kalfalık nedir / hakkında ne biliyorsunuz?",
+        "a": "Süleymaniye Camii (İstanbul)."
+      },
+      {
+        "q": "Ustalık nedir / hakkında ne biliyorsunuz?",
+        "a": "Selimiye Camii (Edirne). Dünya Mirası listesindedir."
+      },
+      {
+        "q": "Mavi Camii (Sultanahmet) nedir / hakkında ne biliyorsunuz?",
+        "a": "Sedefkar Mehmet Ağa tarafından yapıldı. Avrupalılar çinilerinden dolayı \"Blue Mosque\" der."
+      },
+      {
+        "q": "Topkapı nedir / hakkında ne biliyorsunuz?",
+        "a": "Klasik dönem, en uzun süre kullanılan merkez (Fatih)."
+      },
+      {
+        "q": "İshak Paşa nedir / hakkında ne biliyorsunuz?",
+        "a": "İlk kalorifer sistemi buradadır (Ağrı)."
+      },
+      {
+        "q": "Dolmabahçe-Çırağan-Yıldız nedir / hakkında ne biliyorsunuz?",
+        "a": "Geç dönem, Batı tarzı saraylar."
+      },
+      {
+        "q": "Osmanlı mimarisi ile ilgili şu bilgi nedir?",
+        "a": "Doğru. 4. Mimari Terimler"
+      },
+      {
+        "q": "Külliye nedir / hakkında ne biliyorsunuz?",
+        "a": "Caminin merkezinde olduğu sosyal tesisler bütünü (Okul, aşevi, hastane)."
+      },
+      {
+        "q": "Arasta nedir / hakkında ne biliyorsunuz?",
+        "a": "Çarşı, genelde külliyenin parçasıdır."
+      },
+      {
+        "q": "Kümbet / Türbe nedir / hakkında ne biliyorsunuz?",
+        "a": "Anıt mezar."
+      },
+      {
+        "q": "İmaret nedir / hakkında ne biliyorsunuz?",
+        "a": "Aşevi (Halka bedava yemek verilen yer)."
+      },
+      {
+        "q": "Mihrimah ne demektir?",
+        "a": "Güneş ve Ay. \"Kanuni'nin kızı, Sinan'ın eser adadığı isim.\""
+      },
+      {
+        "q": "Külliye ne demektir?",
+        "a": "Kompleks yapı. Caminin merkezinde olduğu sosyal tesisler bütünü."
+      },
+      {
+        "q": "Portal ne demektir?",
+        "a": "Büyük Kapı. Saray ve cami girişlerindeki görkemli kapılar."
+      },
+      {
+        "q": "İs Odası ne demektir?",
+        "a": "Mürekkep Odası. Süleymaniye'de kandil isinden mürekkep elde edilen yer."
+      },
+      {
+        "q": "Revak ne demektir?",
+        "a": "Kemerli sundurma. Camilerin avlusundaki sütunlu gölgelikler."
+      },
+      {
+        "q": "Dizdar ne demektir?",
+        "a": "Kale Muhafızı. Yapıların güvenliğinden sorumlu kişi."
+      },
+      {
+        "q": "Kalfalık nedir / hakkında ne biliyorsunuz?",
+        "a": "Süleymaniye Camii (İstanbul). (İçinde is odası, hava sirkülasyonu ve akustiğiyle dünya harikasıdır)."
+      },
+      {
+        "q": "Ustalık nedir / hakkında ne biliyorsunuz?",
+        "a": "Selimiye Camii (Edirne). UNESCO Dünya Miras Listesi'ndedir."
+      },
+      {
+        "q": "İshak Paşa Sarayı nedir / hakkında ne biliyorsunuz?",
+        "a": "Ağrı Doğubeyazıt'tadır. Dünyanın ilk kalorifer (merkezi ısıtma) sistemi buradadır."
+      },
+      {
+        "q": "Topkapı Sarayı nedir / hakkında ne biliyorsunuz?",
+        "a": "Klasik dönemin en uzun süreli yönetim merkezidir (Batı etkisi yoktur)."
+      },
+      {
+        "q": "Batı Tarzı Saraylar nedir / hakkında ne biliyorsunuz?",
+        "a": "Dolmabahçe (Atatürk'ün vefat ettiği yer), Beylerbeyi, Çırağan, Yıldız."
+      },
+      {
+        "q": "Mimar Kemalettin nedir / hakkında ne biliyorsunuz?",
+        "a": "Osmanlı sonu, Cumhuriyet başı \"Milli Mimari\"nin dev ismi."
+      },
+      {
+        "q": "Vecihi Hürkuş nedir / hakkında ne biliyorsunuz?",
+        "a": "Efsane Türk pilotu, \"Kara Bela\" lakaplı havacı."
+      },
+      {
+        "q": "Yaşar Erkan nedir / hakkında ne biliyorsunuz?",
+        "a": "Olimpiyatlarda (1936 Berlin) Türkiye'ye ilk altın madalyayı kazandıran güreşçidir. (Hitler'i ağlatan adam!)."
+      }
+    ]
+  }
+}

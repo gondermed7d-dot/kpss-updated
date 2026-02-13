@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>KPSS Tarih Flashcards</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- ANA SAYFA -->
+  <div id="main" class="screen active">
+    <div class="main-header">
+      <div class="main-badge">KPSS Tarih</div>
+      <h1 class="main-title">Flashcards</h1>
+      <p class="main-sub">Yükleniyor...</p>
+    </div>
+    <div class="tabs" id="tabs"></div>
+    <div class="topic-list" id="topicList"></div>
+    <button class="btn-all" id="btnAll"></button>
+  </div>
+
+  <!-- ÇALIŞMA EKRANI -->
+  <div id="study" class="screen">
+    <div class="study-top">
+      <button class="btn-back" id="btnBack">←</button>
+      <div class="study-topic" id="studyTopic"></div>
+      <div class="study-counter" id="studyCounter"></div>
+    </div>
+    <div class="progress-wrap">
+      <div class="progress-bar">
+        <div class="progress-fill" id="progFill"></div>
+      </div>
+    </div>
+    <div class="score-strip">
+      <span class="s-know" id="sKnow">✓ 0</span>
+      <span class="s-dont" id="sDont">✗ 0</span>
+      <span class="s-left" id="sLeft">Kalan: 0</span>
+    </div>
+    <div class="card-area">
+      <div class="card-container" id="cardCont">
+        <div class="card-inner" id="cardInner">
+          <div class="card-face card-front">
+            <div class="card-label">Soru</div>
+            <div class="card-text" id="qText"></div>
+            <div class="card-tap">dokun → çevir</div>
+          </div>
+          <div class="card-face card-back">
+            <div class="card-label">Cevap</div>
+            <div class="card-text" id="aText"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="actions">
+      <button class="btn-act btn-dont" id="btnDont">✗ Bilmiyorum</button>
+      <button class="btn-act btn-shuf" id="btnShuf" title="Karıştır">⟳</button>
+      <button class="btn-act btn-know" id="btnKnow">✓ Biliyorum</button>
+    </div>
+  </div>
+
+  <!-- SONUÇ EKRANI -->
+  <div id="result" class="screen">
+    <div class="res-icon">🏆</div>
+    <h2 class="res-title" id="resTitle">Tebrikler!</h2>
+    <div class="res-stats">
+      <div class="res-stat know"><span id="rKnow">0</span>Biliyorum</div>
+      <div class="res-stat dont"><span id="rDont">0</span>Bilmiyorum</div>
+    </div>
+    <button class="btn-res btn-retry" id="btnRetry">Tekrar Çalış</button>
+    <button class="btn-res btn-rw" id="btnRW" style="display: none">Bilmediklerimi Çalış</button>
+    <button class="btn-res btn-home" id="btnHome">Ana Sayfa</button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
